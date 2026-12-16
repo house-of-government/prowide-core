@@ -2,9 +2,9 @@ name: "CodeQL"
 
 on:
   push:
-    branches: [ "main", "CU-*", "SRU*" ]
+    branches: [ "prowide-core", "CU-*", "SRU*" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "prowide-core" ]
   schedule:
     - cron: "59 12 * * 2"
 

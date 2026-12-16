@@ -4,7 +4,7 @@ name: Java CI with Gradle
 
 on:
   push:
-    branches: [ "main", "SRU2026", "SRU2025-java8-maintenance", "SRU2026-java8-maintenance" ]
+    branches: [ "prowide-core", "SRU2026", "SRU2025-java8-maintenance", "SRU2026-java8-maintenance" ]
 #  pull_request:
 #    branches: [ "main" ]
 
@@ -49,7 +49,7 @@ jobs:
   # This job generates and submits a dependency graph, enabling Dependabot Alerts for all project dependencies.
   # We only run it on the default branch to avoid spamming the Dependabot alerts for the maintenance branches.
   dependency-submission:
-    if: github.ref == 'refs/heads/main' || github.head_ref == 'main'
+    if: github.ref == 'refs/heads/prowide-core' || github.head_ref == 'prowide-core'
     runs-on: ubuntu-latest
     permissions:
       contents: write
